@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>出埃及記12:1-14 研經筆記｜2026-08-25 研經小組</title>
+<style>
+  :root{
+    --bg:#fbfaf7; --fg:#1c1a17; --muted:#6b645a; --rule:#e0dbd1;
+    --card:#fff; --accent:#8a5a2b; --accent-soft:#f4ece1;
+    --warn-bg:#fdf4e7; --warn-br:#d8a24a; --warn-fg:#6b4514;
+    --danger-bg:#fbeceb; --danger-br:#c4564a; --danger-fg:#7a2a22;
+    --ok-bg:#eef4ec; --ok-br:#6d9161; --ok-fg:#33512a;
+    --quote-bg:#f5f1ea;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#161513; --fg:#e9e5dd; --muted:#a09789; --rule:#332f2a;
+      --card:#1e1c19; --accent:#d9a066; --accent-soft:#2a231b;
+      --warn-bg:#2b2113; --warn-br:#a3762f; --warn-fg:#e8c78a;
+      --danger-bg:#2d1815; --danger-br:#a8493d; --danger-fg:#f0a99e;
+      --ok-bg:#1a241a; --ok-br:#5c7d52; --ok-fg:#b5cfa9;
+      --quote-bg:#232019;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#161513; --fg:#e9e5dd; --muted:#a09789; --rule:#332f2a;
+    --card:#1e1c19; --accent:#d9a066; --accent-soft:#2a231b;
+    --warn-bg:#2b2113; --warn-br:#a3762f; --warn-fg:#e8c78a;
+    --danger-bg:#2d1815; --danger-br:#a8493d; --danger-fg:#f0a99e;
+    --ok-bg:#1a241a; --ok-br:#5c7d52; --ok-fg:#b5cfa9;
+    --quote-bg:#232019;
+  }
+  :root[data-theme="light"]{
+    --bg:#fbfaf7; --fg:#1c1a17; --muted:#6b645a; --rule:#e0dbd1;
+    --card:#fff; --accent:#8a5a2b; --accent-soft:#f4ece1;
+    --warn-bg:#fdf4e7; --warn-br:#d8a24a; --warn-fg:#6b4514;
+    --danger-bg:#fbeceb; --danger-br:#c4564a; --danger-fg:#7a2a22;
+    --ok-bg:#eef4ec; --ok-br:#6d9161; --ok-fg:#33512a;
+    --quote-bg:#f5f1ea;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font-family:"Noto Serif TC","Songti TC",Georgia,"Times New Roman",serif;
+    line-height:1.85; font-size:17px;
+    -webkit-text-size-adjust:100%;
+  }
+  .wrap{max-width:820px; margin:0 auto; padding:2.5rem 1.25rem 6rem}
+  header{border-bottom:2px solid var(--accent); padding-bottom:1.25rem; margin-bottom:1.5rem}
+  .kicker{font-size:.8rem; letter-spacing:.14em; color:var(--accent); font-weight:700; margin:0 0 .5rem}
+  h1{font-size:1.85rem; line-height:1.35; margin:0 0 .6rem; letter-spacing:-.01em}
+  .sub{color:var(--muted); font-size:.92rem; margin:0}
+  .meta{display:flex; flex-wrap:wrap; gap:.45rem; margin-top:1rem}
+  .tag{
+    font-family:ui-sans-serif,system-ui,-apple-system,sans-serif;
+    font-size:.75rem; padding:.24rem .6rem; border-radius:999px;
+    background:var(--accent-soft); color:var(--accent); border:1px solid var(--rule);
+    white-space:nowrap;
+  }
+  .notice{
+    display:flex; gap:.7rem; align-items:flex-start;
+    background:var(--danger-bg); border:1px solid var(--danger-br); color:var(--danger-fg);
+    border-radius:8px; padding:1rem 1.15rem; margin:1.4rem 0 0;
+    font-family:ui-sans-serif,system-ui,-apple-system,sans-serif; font-size:.92rem; line-height:1.7;
+  }
+  .notice b{display:block; font-size:.95rem; margin-bottom:.2rem}
+  h2{
+    font-size:1.3rem; margin:3rem 0 .35rem; padding-top:1.4rem;
+    border-top:1px solid var(--rule); letter-spacing:-.005em;
+  }
+  h2 .ts{
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+    font-size:.72rem; color:var(--muted); font-weight:400;
+    display:block; margin-top:.3rem; letter-spacing:.02em;
+  }
+  h3{font-size:1.05rem; margin:1.9rem 0 .5rem; color:var(--accent)}
+  p{margin:.75rem 0}
+  ul,ol{margin:.7rem 0; padding-left:1.4rem}
+  li{margin:.45rem 0}
+  strong{font-weight:700}
+  blockquote{
+    margin:1.1rem 0; padding:.9rem 1.1rem; background:var(--quote-bg);
+    border-left:3px solid var(--accent); border-radius:0 4px 4px 0;
+  }
+  blockquote p{margin:.3rem 0}
+  blockquote cite{
+    display:block; font-style:normal; font-size:.78rem; color:var(--muted);
+    margin-top:.45rem; font-family:ui-monospace,Menlo,monospace;
+  }
+  .box{
+    border-radius:6px; padding:1rem 1.15rem; margin:1.4rem 0;
+    border-left:4px solid; font-size:.95rem;
+  }
+  .box p:first-child{margin-top:0}
+  .box p:last-child{margin-bottom:0}
+  .box .label{
+    font-family:ui-sans-serif,system-ui,sans-serif; font-weight:700;
+    font-size:.78rem; letter-spacing:.06em; display:block; margin-bottom:.4rem;
+  }
+  .warn{background:var(--warn-bg); border-color:var(--warn-br); color:var(--warn-fg)}
+  .danger{background:var(--danger-bg); border-color:var(--danger-br); color:var(--danger-fg)}
+  .ok{background:var(--ok-bg); border-color:var(--ok-br); color:var(--ok-fg)}
+  .scroll{overflow-x:auto; -webkit-overflow-scrolling:touch; margin:1.2rem 0}
+  table{border-collapse:collapse; width:100%; font-size:.88rem;
+    font-family:ui-sans-serif,system-ui,-apple-system,sans-serif}
+  th,td{border:1px solid var(--rule); padding:.5rem .65rem; text-align:left; vertical-align:top}
+  th{background:var(--accent-soft); font-weight:700; white-space:nowrap}
+  .toc{
+    background:var(--card); border:1px solid var(--rule); border-radius:8px;
+    padding:1rem 1.3rem; margin:1.6rem 0;
+    font-family:ui-sans-serif,system-ui,-apple-system,sans-serif; font-size:.88rem;
+  }
+  .toc b{display:block; margin-bottom:.5rem; color:var(--accent); font-size:.8rem; letter-spacing:.06em}
+  .toc ol{margin:0; padding-left:1.2rem}
+  .toc li{margin:.25rem 0}
+  footer{
+    margin-top:3.5rem; padding-top:1.2rem; border-top:1px solid var(--rule);
+    color:var(--muted); font-size:.82rem; font-family:ui-sans-serif,system-ui,-apple-system,sans-serif;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <p class="kicker">研經小組 · 出埃及記查經</p>
+  <h1>門上的血：除酵、公義，與上帝節制的能力</h1>
+  <p class="sub">出埃及記 12:1–14｜2026-08-25 錄音（00:00:00–01:06:00，經文討論部分）</p>
+  <div class="meta">
+    <span class="tag">出埃及記 12:1-14</span>
+    <span class="tag">逾越節・除酵</span>
+    <span class="tag">羊羔的血</span>
+    <span class="tag">公義的歷史性</span>
+    <span class="tag">上帝節制能力</span>
+    <span class="tag">因信稱義</span>
+    <span class="tag">聖餐開放性</span>
+  </div>
+</header>
+
+<div class="notice">
+  <span>⚠️</span>
+  <div>
+    <b>這是 AI 校稿版，還沒經過人耳複核</b>
+    全篇由本機語音辨識（faster-whisper）轉錄、AI 分段依上下文校對簡繁與明顯錯字後整理而成，逐字稿本身沒有真人聽過音檔核對。這場錄音的語音辨識特別破碎（多半是單字或短詞一個時間戳），文中的人名、專有名詞、部分關鍵字都可能有誤聽，尤其原稿標記【待確認】的地方（例如「荷西阿」「羅牧師」，以及全篇反覆出現、疑似都是「逾越節」的「月節／育月節」）都還沒有被證實。請把這篇筆記當作「AI 讀完逐字稿後的初步整理」，重要引用或要公開使用前，建議對照逐字稿或錄音再確認一次。這個頁面只收錄 00:00–01:06 的經文討論部分——之後聚會轉為小組成員間的私人閒聊，基於隱私考量不收錄在這個公開頁面。
+  </div>
+</div>
+
+<div class="toc">
+  <b>本篇脈絡</b>
+  <ol>
+    <li>一、逾越節是先有節期，還是先有故事？（00:00–00:08）</li>
+    <li>二、除酵的謎題：把老麵都清乾淨之後，怎麼發新的麵？（00:03–00:08）</li>
+    <li>三、無酵餅與「帶著走」：節慶食物是怎麼慢慢加料的（00:08–00:18）</li>
+    <li>四、水煮還是火烤：內臟到底是要獻給神，還是要給人吃？（00:12–00:24，含底本說插曲）</li>
+    <li>五、「越過」還是「保護」：一場原文考據，與靈異解經的警覺（00:24–00:30）</li>
+    <li>六、何西阿的殘忍：公義的理解也在演化（00:29–00:36）</li>
+    <li>七、世世代代的定例：紀念需要故事撐著（00:33–00:36）</li>
+    <li>八、耶和華巡行埃及：一幅畫面裡的救恩（00:36–00:42）</li>
+    <li>九、節制的能力：上帝為什麼要自我設限（00:42–00:48）</li>
+    <li>十、頭生的重量：不是我們比埃及人強（00:48–00:54）</li>
+    <li>十一、因信稱義：保羅在氣什麼（00:54–01:00）</li>
+    <li>十二、誰可以領聖餐：從逾越節條例談到教會實務（01:00–01:06）</li>
+  </ol>
+</div>
+
+<h2>一、逾越節是先有節期，還是先有故事？<span class="ts">00:00:00 – 00:02:30</span></h2>
+
+<p>查經一開始就直接切入一個相當學術的提問：逾越節這個節期，到底是先有節慶儀式、後來才被寫進出埃及的故事裡，還是先有出埃及這個歷史事件、後來才發展成節期？有人提出一種假說——這可能要到「被虜歸回時期」（從巴比倫回來之後，摩西五經才有文字化的定本）才真正確立下來，但這不代表五經裡的<strong>故事內容</strong>是那時候才「發明」的，只是成文、確立為固定禮儀的時間點比較晚。</p>
+
+<p>由此帶出更細緻的假說：逾越節很可能是<strong>兩套原本各自獨立的生活記憶被揉合在一起</strong>的產物——一套是祭祀習慣（用羊獻祭），另一套是農業生活的記憶（無酵餅，象徵新穀物進來之前要先除掉舊酵）。有人覺得這個講法合理，但牧師直接表示不太同意，並丟出下一段要處理的問題：除酵這件事，本身邏輯上就很奇怪。</p>
+
+<h2>二、除酵的謎題：把老麵都清乾淨之後，怎麼發新的麵？<span class="ts">00:02:30 – 00:08:11</span></h2>
+
+<p>牧師的疑問很實際：古代沒有工業化酵母粉，麵包發酵靠的是「老麵」——每次做麵團都要刻意留一點下來，加新麵粉進去繼續養，代代相傳。如果逾越節前要求把家裡的酵全部除掉，那除酵之後要怎麼發出新的麵？總不能每次都重新培養酵母，那樣會有好長一段時間吃不到發酵的麵食。</p>
+
+<p>討論後傾向認為，「除酵」比較可能不是真的把所有酵源徹底銷毀，而是<strong>把酵暫時搬到生活範圍之外（屋外）</strong>，等節期過了再拿回來——這樣「除舊」更多是一種<strong>象徵性的動作</strong>，而不是真的把家當全部清空重來，就像台灣人過年前大掃除，也不會真的把還能用的舊東西全丟掉，「沒有錢換新的就儘量不要除」。</p>
+
+<div class="box ok">
+  <span class="label">💡 除酵在講什麼</span>
+  <p>酵在這裡被賦予了「舊的、負面的」象徵意義——除酵不是衛生問題，而是一種<strong>文學／宗教意義上的除舊</strong>，把上一個週期殘留的東西暫時挪開，好迎接新的開始。這個象徵性的動作，跟後面新約保羅講「把舊酵除淨，好使你們成為新團」的用法，其實是同一套隱喻的延續。</p>
+</div>
+
+<h2>三、無酵餅與「帶著走」：節慶食物是怎麼慢慢加料的<span class="ts">00:08:11 – 00:18:00</span></h2>
+
+<p>話題轉到逾越節這一餐吃什麼。無酵餅之所以無酵，除了除舊的象徵，也因為<strong>不需要發酵、保存久、方便帶著走</strong>——呼應了出埃及那一夜「走得很急」的處境。這裡也岔出一段關於曆法的討論：出埃及記講「你們要以本月為正月」，但以色列歷史上其實用過不只一種曆法（有些猶太新年在九月而非四月），埃及的曆法根據尼羅河氾濫週期，巴勒斯坦則根據春雨秋雨——兩地的農業節奏剛好相反，收成季節落在完全不同的月份，這也連結到福音書裡「耶穌看到無花果樹，卻不是結果子的季節」這個小細節。</p>
+
+<p>逾越節那一餐原本的內容其實很單純：<strong>烤羊肉、無酵餅、苦菜</strong>，跟後代逾越節晚餐加了鹽水、水煮蛋等等豐富許多的內容不一樣——那些是後來慢慢添加上去的。有人就地取材，拿台灣除夕圍爐當例子：現在團圓飯少不了「年年有魚」，但那其實是外省移民帶來的諧音吉祥話，早期台灣人吃的是「春花飯」——飯上插一朵紙做的春仔花，「春」與台語「剩」諧音，象徵年年有餘，是完全不同的一套諧音邏輯。節慶食物的內容，就是會隨著時代、隨著人開始過得比較好，一直被加進新的詮釋與新的菜色。</p>
+
+<p>段落尾聲回到出12:9的規定：「不可吃生的，也不可用水煮，要帶著頭、腿、內臟，用火烤全隻」——<span style="color:var(--muted); font-size:.85em">（逐字稿原稿在「不可以用水煮」這句漏聽了「不」字，讀起來一度變成「可以用水煮」，跟緊接著的「不能用煮的」自相矛盾，這處建議優先核對錄音）</span>。牧師對「連內臟都要一起烤」這條規定想不透，並帶出下一段的疑問。</p>
+
+<h2>四、水煮還是火烤：內臟到底是要獻給神，還是要給人吃？<span class="ts">00:12:00 – 00:24:00</span></h2>
+
+<p>羊羔要整隻烤、不能肢解、連內臟都要一起烤——這條規定讓牧師很困惑，因為根據利未記燔祭的規定，內臟（尤其內臟油）是要整個燒給神的祭物，不是給人吃的。那麼逾越節這裡要求連內臟一起烤來吃，究竟是把整隻羊當成獻給神的祭物，還是單純給人吃的一餐？「祭物是給神的，這個是給人的，就卡在這裡。」有人聯想到平安祭的模式（一部分獻神、一部分獻祭者當場享用），但平安祭並沒有規定要把內臟一起燒了才吃，這個對照沒有完全解開疑惑，最後只能半開玩笑說「這可能要來請教羅牧師，回去翻舊約筆記」——「不過你看，現在顯然我都忘記了。」</p>
+
+<div class="box warn">
+  <span class="label">⚠️ 底本說的插曲</span>
+  <p>糾結「利未記跟出埃及記到底誰先誰後」的時候，話題順勢岔到聖經的來源批判（底本說／JEDP假說）：現在看到的經文次序，很可能是「先有各種材料，後來才被編輯拼在一起」，而學者提出的來源理論本身也帶有相當多的想像成分，「只是看誰說的比較合理，沒有證據可以證明」——是一段對聖經學術方法保持謙遜的自我提醒。</p>
+</div>
+
+<h2>五、「越過」還是「保護」：一場原文考據，與靈異解經的警覺<span class="ts">00:24:00 – 00:29:41</span></h2>
+
+<p>話題轉向出12:13「我一見這血，就越過你們去」。有人查資料說原文有「保護」的意思，但另一人立刻提出質疑：這牽涉到主動與被動的差別——如果只是「越過」，那是比較消極的「不殺你」；但如果是「保護」，意思就完全不一樣了。牧師當場停下來查證原文，確認之後結論是：<strong>原文本身的意思確實只是「跳過去、越過去」</strong>，比較消極；「保護」是後來的引申讀法，源自整個故事發展下來，血確實產生了保護的效果，也連結到後世喜歡用「遮蓋」的意象去談耶穌的寶血。</p>
+
+<blockquote>
+  <p>我這樣再看下去，也要靈異解經起來了……可是就會提醒自己說，還是要多一點根據，對於原文的掌握、脈絡的掌握還是要有一定程度，不可以只是靠自己的想像去連結。對，我一直說，還是有很多人從當中得到造就，這個就好。</p>
+  <cite>00:27:37 – 00:28:09</cite>
+</blockquote>
+
+<p>這段對「靈異解經」的自我提醒——半自嘲、半認真——後來延伸出一個更大的問題：太執著於「用理性判斷經文合不合理」，反而可能讓人跌倒；因為上帝的帶領常常「超越理性」，而<strong>「2000年前的人的合理，跟我們今天的合理是不一樣的」</strong>。</p>
+
+<h2>六、何西阿的殘忍：公義的理解也在演化<span class="ts">00:29:28 – 00:33:10</span></h2>
+
+<p>由「合理」這個詞，有人聯想到最近「新眼光」讀經正在讀何西阿書<span style="color:var(--muted); font-size:.85em">（逐字稿聽打為「荷西阿」）</span>——上帝命令何西阿娶淫婦為妻，第一個直覺反應是：「上帝為什麼要對何西阿這麼殘忍？難道這是上帝的公義嗎？」而這一問，正好呼應了古代社會對「公義」的理解跟今天很不一樣：在奴隸制的時代，「奴隸就是奴隸、自由人就是自由人」本身就被視為一種正義、一種理所當然的秩序——不是不公義，而是<strong>當時的公義觀</strong>本身就建立在這種身份分野之上。</p>
+
+<div class="box ok">
+  <span class="label">💡 演化，不是進化</span>
+  <p>組員特意選用「演化」而不是「進化」這個詞，因為「到底這種演變是進步還是退步，很難講」——每個時代自認理所當然的價值觀，都一直在被挑戰、一直在變動中，教會的牧養方式也不例外，「我們的會友也一直在演化」「教會一直在演化」。但也隨即補上一句提醒：演化之外，還是要明白神的旨意是什麼，不能把「一切都在變」當成鬆綁一切標準的藉口。</p>
+</div>
+
+<h2>七、世世代代的定例：紀念需要故事撐著<span class="ts">00:33:19 – 00:36:00</span></h2>
+
+<p>經文讀到出12:14「你們要紀念這日，守為耶和華的節，作為你們世世代代永遠的定例」<span style="color:var(--muted); font-size:.85em">（逐字稿原將「定例」誤聽為「地利」，已依和合本原文校正）</span>。「世世代代」這個詞讓人一時語塞——這是很隆重的承諾，但你怎麼能保證下一代還會繼續遵守？討論收斂到一個簡單的答案：因為前面十二、十三節已經把「拯救」的具體故事講清楚了，<strong>紀念本身需要有一個故事撐著才立得住</strong>——沒有故事的紀念，只是空洞的儀式重複。</p>
+
+<h2>八、耶和華巡行埃及：一幅畫面裡的救恩<span class="ts">00:36:12 – 00:42:00</span></h2>
+
+<p>回到出12:12的逐字細讀：「我要巡行埃及地」的「巡行」，其實就是「穿越、走遍」的意思——耶和華走遍整個埃及地，擊殺所有頭生的，展現超越所有埃及神明的能力，唯獨門上有血的人家被越過。這裡拋出全場一個核心提問：<strong>這個畫面讓你想到什麼叫救恩？</strong>第一個直覺反應是耶穌的十字架，但馬上有人踩了煞車：</p>
+
+<blockquote>
+  <p>可是這樣連結會不會太快了？不需要十字架的聯想，我們光是這個畫面就可以想：什麼叫救恩？……唯一能夠讓上帝不做這件事情的是什麼？是按照上帝所吩咐的去做。</p>
+  <cite>00:39:35 – 00:40:16</cite>
+</blockquote>
+
+<p>結論很清楚：沒有任何力量能阻擋上帝行使他的能力——包括所有埃及的神靈都不能——<strong>唯一能讓上帝止步的，是人照著他所吩咐的去做</strong>（在門框上塗血）。這不是因為有什麼別的依靠，而純粹是「聽話」；救恩的核心不在於「上帝沒有能力傷害你」，而在於「上帝主動提供了一條不被傷害的路」。</p>
+
+<h2>九、節制的能力：上帝為什麼要自我設限<span class="ts">00:42:00 – 00:48:03</span></h2>
+
+<p>這段延續上一段的邏輯，往前推進了一步：如果耶和華在聖經裡通常「最不需要證明自己」，那出埃及記這裡為什麼要如此大陣仗地展現能力？討論後的答案是：這裡展現的不是「證明」，而是<strong>「彰顯」</strong>——而人之所以能夠得到上帝的救援，關鍵不在於人有多好，而在於上帝主動節制了自己的能力。</p>
+
+<blockquote>
+  <p>如果就整部聖經來講，人之所以能夠得到上帝的救援，是因為上帝節制了他的能力……單方面地節制他自己的能力，人才有得到救援的空間。</p>
+  <cite>00:47:45 – 00:48:14</cite>
+</blockquote>
+
+<p>順著這個邏輯，也解釋了為什麼是「羊」而不是別的牲口：以色列人當時是規模較小的遊牧民族（不像蒙古那種擁有戰馬駱駝、驍勇善戰的大遊牧民族），羊是他們幾乎家家戶戶都養、最容易取得的牲口——鴿子不夠份量給大家吃，牛又太貴重。這個選擇本身也反映了他們相對弱小、容易被侵犯的處境。</p>
+
+<h2>十、頭生的重量：不是我們比埃及人強<span class="ts">00:48:03 – 00:54:00</span></h2>
+
+<p>話題深入「頭生的」在古代社會的份量：長子通常能繼承父親九成以上的產業，象徵著父親生命力最旺盛時所生、承載著整個家系生命力的延續——所以「擊殺頭生的」不只是奪走一條命，而是直接摧毀一個家族的未來。把十二、十三節這種「全埃及的頭生的都要被毀滅，唯獨上帝自己畫出的一塊地方被留下」的對比擺在一起看，「這個紀念才有意義」——紀念的核心是清楚知道：<strong>今天能夠存活，是因為上帝為你預留了一個他的能力不進入的空間。</strong></p>
+
+<blockquote>
+  <p>不是我們比埃及人更強……不是因為我們有潛水艇，不是因為我們有海馬斯火箭——是因為我們願意聽從他的話。</p>
+  <cite>00:52:34 – 00:53:01</cite>
+</blockquote>
+
+<p>這句話用了現代軍武的玩笑類比（潛水艇、海馬斯火箭），把「拯救不靠實力、只靠聽話」這個對比講得直白又好笑。段落尾聲也順勢自我提醒：把這整套邏輯直接連到十字架，容易顯得「太廉價、太八股」——一帶到十字架就變成公式，反而少了細細琢磨這段經文自身邏輯的空間。</p>
+
+<h2>十一、因信稱義：保羅在氣什麼<span class="ts">00:54:00 – 01:00:00</span></h2>
+
+<p>延續「上帝制約自己的能力」這個角度，話題轉進因信稱義神學：一個嚴格遵守律法的民族或基督徒，很容易反過來被律法本身綁架，把信仰活成一套律法實踐。但保羅真正攻擊的，<strong>不是猶太人繼續遵守律法本身</strong>，而是猶太基督徒告訴外邦人「你光信耶穌還不夠，還要遵守律法」——這在保羅眼中，等於是在上帝已經預備好的途徑（因信稱義）之上，擅自另外加了一道標準，是對上帝主權的侵犯。</p>
+
+<blockquote>
+  <p>如果我們用「途徑」這個概念來理解，逾越節的這個，就比較不會那麼直接跳進去這種廉價的救恩敘述——上帝為人預備的途徑。</p>
+  <cite>00:56:50 – 00:57:07</cite>
+</blockquote>
+
+<p>因信稱義背後最根本的邏輯，其實是<strong>上帝的絕對主權</strong>：上帝定了一條路，沒有人可以在這條路上再加碼、再增加任何標準。這一段也順勢把逾越節「羊血的記號」與因信稱義的邏輯並列——兩者都是上帝單方面預備、人只需要照著去做的一條「途徑」。</p>
+
+<h2>十二、誰可以領聖餐：從逾越節條例談到教會實務<span class="ts">01:00:00 – 01:06:00</span></h2>
+
+<p>回到出12章末段的逾越節條例：本地人和寄居的外人都要遵守才能被拯救，但條例本身有清楚的區隔——受了割禮的可以吃羊肉，沒受割禮的異族人、雇工都不行，但可以吃無酵餅、苦菜。這條界線立刻讓小組聯想到教會現實中的聖餐實務：一年舉行兩次「開放式聖餐」，平常則維持一般（限受洗會友）的聖餐，但實際操作上常常很難拿捏——新朋友不見得清楚規矩，有的長執在意「他有沒有受洗，為什麼可以吃」，但也沒有總會層級的規範可以統一約束（連討論這件事，本身就已經走在很多長老教會前面）。</p>
+
+<p>對話中提出一個具體的思路：把聖餐的門檻，跟會員籍（一種可以投票、參與教會事務的行政權）脫鉤，改成一種<strong>信仰教育</strong>的路徑——只要認同耶穌基督的救恩、願意與他建立關係，就可以來領受聖餐；至於要不要正式成為教會決策的一份子（會員籍），才需要對信仰有更深一層的認識。這樣一來，聖餐台前的門檻，就從「你有沒有受洗的行政資格」，換成了「你認不認同這場救恩」。</p>
+
+<footer>
+  <p>全篇整理自 2026-08-25 錄音逐字稿（AI 校稿版）；全篇無講者標記，因此文中一律以「有人」「組員」「牧師」等泛稱區分發言者，未指名歸屬。這段錄音是同一天103分鐘完整錄影從00:25:00處剪出的後段，前段（00:00–00:25）是另一場「出埃及記3隔週反思」。這個頁面只收錄 01:06 之前的經文討論部分，01:06 之後小組轉為成員間的私人閒聊，基於隱私考量未收錄。</p>
+  <p><a href="player.html" style="color:var(--accent)">→ 逐字稿對照播放器</a>：可跳播聽音檔、對照每個時間戳的逐字稿內容。</p>
+</footer>
+</div>
+</body>
+</html>

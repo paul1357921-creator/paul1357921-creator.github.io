@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <meta name="color-scheme" content="dark">
+  <title>小琉球潛水店｜IG 自動回覆說帖</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", sans-serif;
+      color: #f5f6f8;
+      background: #101115;
+      --muted: #b9bdc9;
+      --line: #343741;
+      --surface: #1b1d24;
+      --accent: #cef5bd;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-size: 16px; line-height: 1.65; overflow-wrap: anywhere; }
+    main { max-width: 42rem; margin: auto; padding: 2rem 1rem 3rem; }
+    h1, h2, h3, p { margin: 0; }
+    h1 { font-size: 2rem; line-height: 1.22; letter-spacing: -.035em; }
+    h2 { font-size: 1.4rem; line-height: 1.4; }
+    h3 { font-size: 1rem; line-height: 1.5; }
+    p + p { margin-top: .65em; }
+    .eyebrow { font-size: .82rem; color: var(--accent); font-weight: 700; margin-bottom: .45rem; }
+    .intro { margin-top: .8rem; color: var(--muted); max-width: 34rem; }
+    section { margin-top: 2.1rem; }
+    .chat {
+      margin-top: .8rem;
+      border: 1px solid var(--line);
+      border-radius: 1.4rem;
+      background: #0b0c10;
+      overflow: hidden;
+    }
+    .chat-header {
+      display: flex; align-items: center; gap: .7rem;
+      padding: .9rem 1rem;
+      border-bottom: 1px solid #25272f;
+    }
+    .avatar {
+      display: grid; place-items: center; flex: 0 0 2.45rem; height: 2.45rem;
+      border-radius: 50%; background: #21434b; color: #ddf8f5;
+    }
+    .avatar svg { width: 1.3rem; height: 1.3rem; }
+    .chat-name { display: block; line-height: 1.35; }
+    .chat-meta, .hint, .caption { color: var(--muted); font-size: .875rem; }
+    .demo-tag {
+      margin-left: auto; font-size: .72rem; padding: .15rem .5rem;
+      border-radius: 2rem; border: 1px solid var(--line); color: var(--muted);
+      flex-shrink: 0;
+    }
+    .messages { padding: .9rem .8rem .8rem; }
+    .bubble {
+      width: fit-content; max-width: 90%; padding: .62rem .82rem;
+      margin-top: .5rem; font-size: 1rem; line-height: 1.55;
+    }
+    .bubble.shop { background: #262932; border-radius: 1.15rem 1.15rem 1.15rem .32rem; }
+    .bubble.guest {
+      margin-left: auto; background: var(--accent); color: #132116;
+      border-radius: 1.15rem 1.15rem .32rem 1.15rem;
+    }
+    .messages > .bubble:first-child { margin-top: 0; }
+    fieldset { margin: .8rem 0 0; padding: 0; border: 0; min-width: 0; }
+    legend { padding: 0; margin-bottom: .36rem; }
+    .choice {
+      position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden;
+      clip: rect(0, 0, 0, 0); white-space: nowrap;
+    }
+    .quick {
+      display: flex; align-items: center; justify-content: center;
+      min-height: 44px; padding: .4rem .7rem; margin-top: .4rem;
+      border: 1px solid #505565; border-radius: 2rem;
+      text-align: center; font-size: .94rem; font-weight: 650; cursor: pointer;
+    }
+    .choice:checked + .quick { border-color: var(--accent); color: var(--accent); background: #1b2720; }
+    .choice:focus + .quick { outline: 2px solid #a5c8ff; outline-offset: 2px; }
+    .reply { display: none; margin-top: .8rem; }
+    #price:checked ~ #price-reply,
+    #booking:checked ~ #booking-reply,
+    #human:checked ~ #human-reply { display: block; }
+    .composer {
+      border: 1px solid var(--line); border-radius: 2rem; margin: 0 .8rem .8rem;
+      padding: .55rem .75rem; color: var(--muted); font-size: .875rem;
+      display: flex; align-items: center; gap: .55rem;
+    }
+    .camera {
+      display: grid; place-items: center; width: 1.75rem; height: 1.75rem;
+      border-radius: 50%; color: #fff; background: #41399e;
+    }
+    .camera svg { width: 1rem; height: 1rem; }
+    .caption { margin: .55rem .1rem 0; }
+    .stack { list-style: none; margin: .75rem 0 0; padding: 0; display: grid; gap: .5rem; }
+    .card { border: 1px solid var(--line); border-radius: .85rem; background: var(--surface); padding: .7rem .85rem; }
+    .card p { color: var(--muted); margin-top: .18rem; }
+    dl { margin: .55rem 0 0; }
+    .fact { padding: .5rem 0; border-bottom: 1px solid var(--line); }
+    dt { font-weight: 700; }
+    dd { margin: 0; color: var(--muted); }
+    .note { border-left: 3px solid var(--accent); padding-left: .7rem; margin-top: .85rem; }
+    ol { padding-left: 1.55rem; margin: .65rem 0 0; }
+    ol li + li { margin-top: .35rem; }
+    .lead { margin-top: .6rem; color: var(--muted); }
+    @media (min-width: 36rem) {
+      main { padding: 3rem 1.6rem 4rem; }
+      h1 { font-size: 2.6rem; }
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .messages { padding: 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">小琉球潛水店 · 客服提案</p>
+      <h1>IG 私訊太多，可以讓系統先幫忙回嗎？</h1>
+      <p class="intro">先把每天重複回答的問題整理起來，讓客人查得到資訊，也讓店員拿到足夠的資料確認預約。</p>
+    </header>
+
+    <section aria-labelledby="demo-title">
+      <p class="eyebrow">01 · 私訊示範</p>
+      <h2 id="demo-title">客人會看到什麼？</h2>
+      <div class="chat">
+        <div class="chat-header">
+          <span class="avatar" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M3 6c3-4 6 4 9 0s6 4 9 0M3 12c3-4 6 4 9 0s6 4 9 0M3 18c3-4 6 4 9 0s6 4 9 0"/>
+            </svg>
+          </span>
+          <div><strong class="chat-name">琉球潛水店</strong><div class="chat-meta">IG 私訊 · 自動回覆流程</div></div>
+          <span class="demo-tag">示範</span>
+        </div>
+        <div class="messages">
+          <p class="bubble guest" aria-label="客人：請問體驗潛水多少錢？">請問體驗潛水多少錢？</p>
+          <div class="bubble shop">
+            <p>你好！歡迎詢問小琉球潛水活動。</p>
+            <p>想先看體驗價格、詢問預約，還是請店員幫忙？</p>
+          </div>
+          <fieldset>
+            <legend class="hint">點一個選項，看看系統怎麼回</legend>
+            <input type="radio" class="choice" name="quick-reply" id="price">
+            <label class="quick" for="price">了解體驗潛水價格</label>
+            <input type="radio" class="choice" name="quick-reply" id="booking">
+            <label class="quick" for="booking">我想預約潛水</label>
+            <input type="radio" class="choice" name="quick-reply" id="human">
+            <label class="quick" for="human">我想找真人客服</label>
+
+            <div class="reply" id="price-reply">
+              <p class="bubble guest">我想了解體驗潛水的價格。</p>
+              <p class="bubble shop">這裡會放店家核定的價目表、費用包含的項目和可能加收的費用。也可以先告訴我們預計的日期和人數，店員會再幫你確認。</p>
+            </div>
+            <div class="reply" id="booking-reply">
+              <p class="bubble guest">我想預約潛水。</p>
+              <p class="bubble shop">請提供想參加的日期、人數和活動項目。店員確認名額及參加條件後，會再回覆是否可安排，以及下一步怎麼付款。</p>
+            </div>
+            <div class="reply" id="human-reply">
+              <p class="bubble guest">我想找真人客服。</p>
+              <p class="bubble shop">可以！請簡單說明你想問的事，店員會在客服時段回覆。健康或安全相關問題會請合格教練協助確認。</p>
+            </div>
+          </fieldset>
+        </div>
+        <div class="composer" aria-hidden="true">
+          <span class="camera">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+              <path d="M3 8h4l2-3h6l2 3h4v11H3z" stroke-linejoin="round"/><circle cx="12" cy="13" r="3"/>
+            </svg>
+          </span>
+          <span>發送訊息⋯</span>
+        </div>
+      </div>
+      <p class="caption">這是離線流程示範。實際價格、名額與回覆時間，以店家公告為準。</p>
+    </section>
+
+    <section aria-labelledby="functions-title">
+      <p class="eyebrow">02 · 第一版功能</p>
+      <h2 id="functions-title">先做好四件事</h2>
+      <ul class="stack grid">
+        <li class="card"><h3>自動歡迎</h3><p>新私訊進來時，先給活動選單與客服回覆時段。</p></li>
+        <li class="card"><h3>回答常見問題</h3><p>先整理 5～10 題，涵蓋價格、活動時間、參加資格、交通與預約。</p></li>
+        <li class="card"><h3>收集預約需求</h3><p>詢問活動、日期、人數與必要的聯絡方式，由店員確認名額。</p></li>
+        <li class="card"><h3>交給真人</h3><p>特殊需求、健康安全、客訴或答不出的問題，交給指定店員處理。</p></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="info-title">
+      <p class="eyebrow">03 · 店家資料</p>
+      <h2 id="info-title">設定前，先整理八類資訊</h2>
+      <dl>
+        <div class="fact"><dt>店家資料</dt><dd>店名、IG 帳號、地址、聯絡管道與營業時間。</dd></div>
+        <div class="fact"><dt>活動項目</dt><dd>店家實際提供的服務，例如體驗潛水、浮潛、證照課程。</dd></div>
+        <div class="fact"><dt>價格</dt><dd>各活動收費、費用包含項目、額外費用。</dd></div>
+        <div class="fact"><dt>參加條件</dt><dd>年齡、游泳能力、證照與店家核准的健康注意事項。</dd></div>
+        <div class="fact"><dt>活動時間與地點</dt><dd>集合時間、活動時長、集合地點與交通方式。</dd></div>
+        <div class="fact"><dt>預約方式</dt><dd>需提前多久、名額確認、訂金與付款流程。</dd></div>
+        <div class="fact"><dt>更改與取消</dt><dd>客人改期、天候或海況不佳時的處理與退費規則。</dd></div>
+        <div class="fact"><dt>真人客服</dt><dd>轉接條件、負責人、通知方式與回覆時段。</dd></div>
+      </dl>
+      <p class="note">遇到健康、安全或適潛問題，系統只提供店家核准的資訊，個別情況由合格教練或醫療專業人員確認。</p>
+    </section>
+
+    <section aria-labelledby="plans-title">
+      <p class="eyebrow">04 · 功能與成本</p>
+      <h2 id="plans-title">三種做法怎麼選？</h2>
+      <ul class="stack">
+        <li class="card"><h3>A｜IG／Meta 原生工具</h3><p>先評估帳號可用的歡迎訊息、常見問題與固定回覆。可用功能依帳號與設定而異，適合從基本項目試起。</p></li>
+        <li class="card"><h3>B｜第三方自動化工具</h3><p>可用關鍵字、對話分流或表單收集資料。費用依工具與用量而定。</p></li>
+        <li class="card"><h3>C｜AI 客服整合</h3><p>可理解不同問法，依店家核定的知識庫回覆。需要納入建置、使用、測試與維護成本。</p></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="questions-title">
+      <p class="eyebrow">05 · 需求確認</p>
+      <h2 id="questions-title">請老闆先回答五個問題</h2>
+      <ol>
+        <li>客人最常問的五個問題是什麼？</li>
+        <li>第一階段要先處理哪些活動？</li>
+        <li>詢問預約時，要先收哪些資料？現在由誰確認名額？</li>
+        <li>哪些問題一定要轉給真人？誰接手、通常什麼時段回？</li>
+        <li>第一版要先減少重複回覆、收齊預約資訊，還是處理不同問法？有多少預算與人力？</li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="pilot-title">
+      <p class="eyebrow">06 · 先試一週</p>
+      <h2 id="pilot-title">從真實私訊整理第一批 FAQ</h2>
+      <p class="lead">取最近 30～50 則客服對話，去除個資後整理出 10 題常見問題，先選 5 題上線測試。跑一週後，看看重複回覆是否減少、客人是否看得懂、預約詢問是否更完整，再決定要不要加入更複雜的分流或 AI。</p>
+    </section>
+  </main>
+</body>
+</html>
